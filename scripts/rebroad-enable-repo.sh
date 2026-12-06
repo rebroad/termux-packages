@@ -5,7 +5,7 @@ set -euo pipefail
 # Other Termux mirrors remain enabled and supply packages absent here.
 : "${PREFIX:=/data/data/com.termux/files/usr}"
 base="https://raw.githubusercontent.com/rebroad/termux-packages/apt-repo"
-key_sha256="49f10af5d74a3e79508693d80a4ccaa9f86200ce654b6b853ac0ebade6577bfc"
+key_sha256="97b269e8a8c3c32f16023d23e4924ca101e059cfbde3787f4b8f2285f212b381"
 repo_key="$PREFIX/etc/apt/keyrings/rebroad.asc"
 list_file="$PREFIX/etc/apt/sources.list.d/rebroad.list"
 pin_file="$PREFIX/etc/apt/preferences.d/00-rebroad"
