@@ -19,6 +19,12 @@ termux_step_post_get_source() {
 	fi
 }
 
+# ZeroTierOne's platform Makefile is the supported build path here. Its
+# CMakeLists.txt has an obsolete minimum-version declaration and is not used.
+termux_step_configure() {
+	:
+}
+
 termux_step_make() {
 	make -j"$TERMUX_PKG_MAKE_PROCESSES" ZT_NATIVE=0 zerotier-one
 }
