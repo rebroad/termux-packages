@@ -13,8 +13,8 @@ Android APK certificate. Full fingerprint:
 98812D13BCDBF9125D44E0DA8C6E5024C203FC56
 ```
 
-The feed now contains a signed Android aarch64 `sccache` package. The public
-key was rotated on 25 October 2026 when the original private signing key was
+The feed contains signed Android aarch64 `sccache` and `zerotier-cli`
+packages. The public key was rotated on 25 October 2026 when the original private signing key was
 unavailable. Existing installations must refresh the ReBroad public key using
 the setup script below before running `pkg update` or `pkg install`. **Do not use `trusted=yes` or
 `allow-unauthenticated` to bypass APT signatures.**
@@ -61,6 +61,12 @@ large .deb blobs cannot exceed GitHub's normal repository file-size limits.
 
 ## Package available now
 
+- Install the ReBroad ZeroTier CLI package with `pkg install zerotier-cli`.
+  It builds from the `rebroad/ZeroTierOne` `exp3` branch and provides the
+  upstream CLI for a local ZeroTier service. Use `zerotier-cli -D<path>` when
+  that service stores its API files outside Termux's default location. The
+  CLI authorization token grants control of the local service; follow its man
+  page instructions to enter and cache the token with owner-only permissions.
 - Signed APT index: [apt-repo](https://github.com/rebroad/termux-packages/tree/apt-repo/dists/stable)
 - Direct .deb release: [sccache 0.18.0+rebroad1](https://github.com/rebroad/termux-packages/releases/tag/sccache-0.18.0-rebroad.1-aarch64)
 - Binary SHA256: `5bd444388daecc327aa1bb311d3b94dfa49b55ad0b96df9f729796b7f6ce8e74`
