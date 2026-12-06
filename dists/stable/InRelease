@@ -5,24 +5,24 @@ Origin: ReBroad
 Label: ReBroad Termux
 Suite: stable
 Codename: stable
-Date: Sun, 01 Nov 2026 11:39:21 GMT
+Date: Sun, 06 Dec 2026 17:44:46 GMT
 Architectures: aarch64
 Components: main
 Description: ReBroad Termux native packages (experimental)
 SHA256:
- b02ed02ca7a9af4d12845b3c87bba501b574f48a8ebc6a1f556bc8a0834537b5             2140 main/binary-aarch64/Packages
- 7ed3f302fa93afd4268e20c5c316edf0579e5ecad6bb8665376f0a57a43b1c3f              992 main/binary-aarch64/Packages.gz
+ a9dd46171da83f15f077744144dc27a4eaa29bfbbde82043156c896813da4ee0             2685 main/binary-aarch64/Packages
+ 63d5b0d461364e21ffa55431de344c7e787b104a4194049ece49ac26813639d1             1192 main/binary-aarch64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEAwD0ES1vXcOP0apLooE8un2sth8FAmrnJOkACgkQooE8un2s
-th/Ragv+MsW4jl9KRYtHjqHucoWZtZgSNon+t5l8T9r3c9VeZhnk7T0fwq7ji3sx
-BZYkjPdrk0pEhPqK4NPgUdUPiPkGUEijoqjwA94VhQV6zqjX8gUg8nZRdBE24oSX
-P5j2uo7UUiqiVbvapGmprI0Gm3Fh98JYQXI3Gvi9xaGWu/VN19L6s4kUFKtmtBOZ
-5VnwJYqkPgddQHE3A4T1b7jPn78cKt4mI+49ZvcXI5PsW4OTt9t+L6evC0ljbtTM
-HGN2DNZVp7tWBrpXopBD+jZkPY4vrRuvsaZsWlYKqULT1JBcujZjbPkZAW+OdrpU
-O+8zaImiERiYTexzo1Iu+uOxAvFAVvDesvC7+C4CJWoFSrJJHNUxMF2/oLUnXU2O
-CaakVoJs67cRCuC1OKdYg3YxpWv16Aa7nlkor6FdkxCv8HcPwKWfRdWaiXIiCrQR
-tThVnhQxYN4bwiwb4YMI/Jt1s2gvU3IX1S7s6EEMAq1MmAmf8WZAQPzOLPA/y+NH
-/CchHdwI
-=z3P4
+iQGzBAEBCgAdFiEEAwD0ES1vXcOP0apLooE8un2sth8FAmsVnw4ACgkQooE8un2s
+th/H7QwAwzg0ecp9zkAuiaPMW+ZkI+uqheFB6rCmTadFVU+WZpQsX4z1ebcucdmA
+fK9x2Z4G01T4qmeo3XdxBUtynF01EDdzZiaTYX8EZ4OrgliOjgX/eMVZjX5VhPFu
+9tSPQV8/SiYMJpLRRDeMFi4d/hob/M41Jeh8hQcHii1aE8/+rg4KyR/WMzmyt75J
+bQuvvg+KeAQpQgnuX+lqXgd3bXqNMVwnS/a7URtpgTKjOaHKeIEOh9HH7wou1Li/
+D+uk+WP9UYwKrBgiG5xhRYrrWqIcvcNL3VwU7vOVxv/J997CQhE1Gs7p3GLUtbxq
+z8hJAETuxm2AmN8wRyzHag/CCsYtVKLojnIor7R2uhloBlibPzfIHByJAhHFdZBG
+JoIT5lnrbAkhp7lmKVmIwD9+RVNKRd1capZfBslEDrdUo0Eefb+NZlHd0N3L6424
+MWSjWxpJ/JtruBA1k/FpV8D9crH0+JV+Omyppm3JYOELwnt7+u2aL4THRsjFMJEU
+n82dvDeY
+=vqge
 -----END PGP SIGNATURE-----
