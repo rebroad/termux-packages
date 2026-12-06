@@ -7,6 +7,7 @@ TERMUX_PKG_SRCURL=git+https://github.com/rebroad/ZeroTierOne.git
 TERMUX_PKG_GIT_BRANCH=exp3
 TERMUX_PKG_SHA256=SKIP_CHECKSUM
 TERMUX_PKG_DEPENDS="libc++"
+TERMUX_PKG_RECOMMENDS="geoip2-database"
 TERMUX_PKG_BUILD_IN_SRC=true
 
 # Keep the package on the exp3 source revision recorded in the ReBroad
