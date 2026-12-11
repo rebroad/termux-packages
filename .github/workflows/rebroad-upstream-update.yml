@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 4 * * *"
   workflow_dispatch:
+    inputs:
+      validation_package:
+        description: Build one named package without committing or publishing it
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -24,9 +30,16 @@ jobs:
 
       - name: Build and validate changed packages before publishing
         shell: bash
+        env:
+          VALIDATION_PACKAGE: ${{ inputs.validation_package }}
         run: |
           set -euo pipefail
-          mapfile -t packages < <(git diff --name-only -- packages/ x11-packages/ | awk -F/ '($1 == "packages" || $1 == "x11-packages") && $3 == "build.sh" {print $2}' | sort -u)
+          if [[ -n "$VALIDATION_PACKAGE" ]]; then
+            [[ "$VALIDATION_PACKAGE" =~ ^[A-Za-z0-9][A-Za-z0-9+_.-]*$ ]] || { echo "Invalid package name: $VALIDATION_PACKAGE" >&2; exit 1; }
+            packages=("$VALIDATION_PACKAGE")
+          else
+            mapfile -t packages < <(git diff --name-only -- packages/ x11-packages/ | awk -F/ '($1 == "packages" || $1 == "x11-packages") && $3 == "build.sh" {print $2}' | sort -u)
+          fi
           (("${#packages[@]}" > 0)) || exit 0
           docker build --tag ghcr.io/termux/package-builder:latest scripts/
           mkdir -p dist
@@ -58,6 +71,7 @@ jobs:
 
       - name: Commit validated recipe updates
         id: commit
+        if: ${{ !inputs.validation_package }}
         shell: bash
         run: |
           set -euo pipefail
@@ -73,7 +87,7 @@ jobs:
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Start package build and APT publication
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' && !inputs.validation_package
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api "repos/${GITHUB_REPOSITORY}/dispatches" -f event_type=rebroad-packages-updated
