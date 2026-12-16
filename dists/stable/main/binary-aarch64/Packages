@@ -8,10 +8,10 @@ Conflicts: htop-legacy
 Breaks: htop-legacy
 Replaces: htop-legacy
 Filename: pool/main/h/htop/htop_3.6.0-dev+rebroad1.20261101112050.gb2e67797-0_aarch64.deb
-Size: 134104
-MD5sum: 460caaabd52931783644e1f4b900452f
-SHA1: c8b6fbf04cc942ac5313e889d0cd9ec2b18c9725
-SHA256: 760472f7753ac1b5639ebf3eaa9554ec85602e29c00aa4c6bc35676a6ea20d43
+Size: 133612
+MD5sum: 8ba5a7251f6ed34eac9da9fcd82a473c
+SHA1: b5413f6174b5b3b387dca6c6f566725b3d626635
+SHA256: f0668cbed118695d89e26ebff31e7bd8faaa755a82cd9355cb88ba98dd9f8684
 Homepage: https://github.com/rebroad/htop
 Description: Interactive process viewer for Linux (ReBroad fork)
 
@@ -22,10 +22,10 @@ Maintainer: @rebroad
 Installed-Size: 16912
 Depends: openssl
 Filename: pool/main/s/sccache/sccache_0.19.0+rebroad2.20261029105629.gb8166766_aarch64.deb
-Size: 5541416
-MD5sum: ca7f5a96b47e21c22ade6156e63bf52e
-SHA1: a363a6dfd701ef251d26afd568e5a472936a838e
-SHA256: c8141ed277f94b7bc1e2841f4e6f16dd51655ab32e4a47765509b089e61bda51
+Size: 5540552
+MD5sum: d1da45b6813cef3ad5fb2430842910ec
+SHA1: a48480950a15a0bbe6e5a23a3103c1644ec983a0
+SHA256: 67dbe61d7980c5e1d8c8a40e0fd04449bd843c10be1777a50db0912ee1b4f8bb
 Homepage: https://github.com/rebroad/sccache
 Description: ReBroad sccache with daemon-free in-process cache access
 
@@ -36,10 +36,10 @@ Maintainer: @rebroad
 Installed-Size: 456
 Depends: android-tools, ffmpeg, libusb, sdl3
 Filename: pool/main/s/scrcpy/scrcpy_5.0.1-20261028+rebroad1-0_aarch64.deb
-Size: 202228
-MD5sum: 099f5ace9762ebe4ffe4578cc13cdaed
-SHA1: 5c3b044b1da4fac2929b45a1b9a8b302eac42e60
-SHA256: a4d97c4200fa50997854df1e656b8374c9b26b4dacf09a86da24b957ad760a00
+Size: 202264
+MD5sum: 1168ae37eca57f80c9e1a015a71a7066
+SHA1: 5b477c2918621f320cf532fde7ff02893d9ed3de
+SHA256: 294a6d2151e5e021c55a12f0d3a2b50854187830fc7ec7480e73a2d30940f93d
 Homepage: https://github.com/rebroad/scrcpy
 Description: Provides display and control of Android devices (ReBroad fork)
 
@@ -50,25 +50,25 @@ Essential: yes
 Maintainer: @rebroad
 Installed-Size: 2396
 Filename: pool/main/t/termux-exec/termux-exec_1:2.5.0-3_aarch64.deb
-Size: 322368
-MD5sum: 7261f00b9a2c9cee8856ff95193fd866
-SHA1: 2f24a1b1a054ebf5a1141ecd814a71282e0e9b63
-SHA256: 735089f3f96a686085bcf6ebf01c2b00f5e65d7f3771d5c3494ecaad6c46beea
+Size: 322704
+MD5sum: 2f8298d9fa3f2bafc1b80bf9134c46f6
+SHA1: e453d85c5618eacc1c20f275e288534f4c974df3
+SHA256: 9bfac6fd37f6cc9605731307d7c8b154a033d27c58fecddadee64308a58a3c2e
 Homepage: https://github.com/rebroad/termux-exec-package
 Description: Termux exec utilities and LD_PRELOAD hooks
 
 Package: zerotier-cli
-Version: 1.16.2+rebroad1.20261216152743.g385d7cef
+Version: 1.16.2+rebroad1.20261216172719.g8fcd4556
 Architecture: aarch64
 Maintainer: @rebroad
 Installed-Size: 1572
 Depends: libc++, libmaxminddb
 Recommends: geoip2-database
-Filename: pool/main/z/zerotier-cli/zerotier-cli_1.16.2+rebroad1.20261216152743.g385d7cef_aarch64.deb
-Size: 460244
-MD5sum: b12d00c67a856f713b1d237f5f968253
-SHA1: efdb7e2c8ddb0a4d5cfc8850244837ec4615159b
-SHA256: 44732feb769ab370260ae70825ccdb4142a3ce2b2a059cff92bd6608c4078fa1
+Filename: pool/main/z/zerotier-cli/zerotier-cli_1.16.2+rebroad1.20261216172719.g8fcd4556_aarch64.deb
+Size: 460092
+MD5sum: b0a11a590266f19b6d9109385654bed7
+SHA1: 10c1c0e002c1d20b8ebaf02e2edd23ce444f1eb7
+SHA256: 8fa85596eb7773c173567df98621e4fef8a35800445445bd639478d920768c67
 Homepage: https://github.com/rebroad/ZeroTierOne
 Description: Command-line client for the local ZeroTier One service
 
