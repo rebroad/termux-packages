@@ -19,6 +19,7 @@ COPY ./build/termux_download.sh /tmp/termux-packages/scripts/build/
 
 # Setup needed packages and the Android SDK and NDK and the CGCT:
 # Fail and retry if Ubuntu mirrors return a partial index while syncing.
+RUN printf 'APT::Snapshot "%s";\n' "$(date -u +%Y%m%dT%H%M%SZ)" > /etc/apt/apt.conf.d/99snapshot
 RUN set -eu; \
 	update_apt_indexes() { \
 		attempt=1; \
