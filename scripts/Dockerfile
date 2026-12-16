@@ -23,7 +23,7 @@ RUN set -eu; \
 	update_apt_indexes() { \
 		attempt=1; \
 		while :; do \
-			if apt-get -o Acquire::Retries=3 -o APT::Update::Error-Mode=any update; then \
+			if apt-get --error-on=any -o Acquire::Retries=3 update; then \
 				return 0; \
 			fi; \
 			if [ "$attempt" -ge 5 ]; then \
