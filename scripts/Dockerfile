@@ -19,6 +19,8 @@ COPY ./build/termux_download.sh /tmp/termux-packages/scripts/build/
 
 # Setup needed packages and the Android SDK and NDK and the CGCT:
 # Fail and retry if Ubuntu mirrors return a partial index while syncing.
+# The minimal base image may not include the CA bundle needed for snapshot.ubuntu.com.
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN printf 'APT::Snapshot "%s";\n' "$(date -u +%Y%m%dT%H%M%SZ)" > /etc/apt/apt.conf.d/99snapshot
 RUN set -eu; \
 	update_apt_indexes() { \
