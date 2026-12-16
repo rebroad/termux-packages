@@ -18,7 +18,25 @@ RUN mkdir -p /tmp/termux-packages/scripts/build
 COPY ./build/termux_download.sh /tmp/termux-packages/scripts/build/
 
 # Setup needed packages and the Android SDK and NDK and the CGCT:
-RUN apt-get update && \
+# Ubuntu mirrors can briefly disagree with their signed index while syncing.
+RUN set -eu; \
+	update_apt_indexes() { \
+		attempt=1; \
+		while :; do \
+			if apt-get -o Acquire::Retries=3 update; then \
+				return 0; \
+			fi; \
+			if [ "$attempt" -ge 5 ]; then \
+				echo "apt-get update failed after $attempt attempts" >&2; \
+				return 1; \
+			fi; \
+			echo "apt-get update failed; clearing package lists before retry $((attempt + 1))/5" >&2; \
+			rm -rf /var/lib/apt/lists/*; \
+			sleep $((attempt * 10)); \
+			attempt=$((attempt + 1)); \
+		done; \
+	}; \
+	update_apt_indexes && \
 	apt-get -yq upgrade && \
 	apt-get install -yq sudo lsb-release software-properties-common && \
 	userdel ubuntu && \
