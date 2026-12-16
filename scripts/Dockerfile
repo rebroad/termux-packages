@@ -18,12 +18,12 @@ RUN mkdir -p /tmp/termux-packages/scripts/build
 COPY ./build/termux_download.sh /tmp/termux-packages/scripts/build/
 
 # Setup needed packages and the Android SDK and NDK and the CGCT:
-# Ubuntu mirrors can briefly disagree with their signed index while syncing.
+# Fail and retry if Ubuntu mirrors return a partial index while syncing.
 RUN set -eu; \
 	update_apt_indexes() { \
 		attempt=1; \
 		while :; do \
-			if apt-get -o Acquire::Retries=3 update; then \
+			if apt-get -o Acquire::Retries=3 -o APT::Update::Error-Mode=any update; then \
 				return 0; \
 			fi; \
 			if [ "$attempt" -ge 5 ]; then \
