@@ -23,8 +23,8 @@ COPY ./build/termux_download.sh /tmp/termux-packages/scripts/build/
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN snapshot_id="$(date -u +%Y%m%dT%H%M%SZ)" && \
 	sed -i \
-		-e "s|^URIs: http://archive.ubuntu.com/ubuntu$|URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}|" \
-		-e "s|^URIs: http://security.ubuntu.com/ubuntu$|URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}|" \
+		-e "s|^URIs: http://archive.ubuntu.com/ubuntu/*$|URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}|" \
+		-e "s|^URIs: http://security.ubuntu.com/ubuntu/*$|URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}|" \
 		/etc/apt/sources.list.d/ubuntu.sources && \
 	test "$(grep -c "^URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}$" \
 		/etc/apt/sources.list.d/ubuntu.sources)" -eq 2
