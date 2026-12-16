@@ -21,7 +21,13 @@ COPY ./build/termux_download.sh /tmp/termux-packages/scripts/build/
 # Fail and retry if Ubuntu mirrors return a partial index while syncing.
 # The minimal base image may not include the CA bundle needed for snapshot.ubuntu.com.
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
-RUN printf 'APT::Snapshot "%s";\n' "$(date -u +%Y%m%dT%H%M%SZ)" > /etc/apt/apt.conf.d/99snapshot
+RUN snapshot_id="$(date -u +%Y%m%dT%H%M%SZ)" && \
+	sed -i \
+		-e "s|^URIs: http://archive.ubuntu.com/ubuntu$|URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}|" \
+		-e "s|^URIs: http://security.ubuntu.com/ubuntu$|URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}|" \
+		/etc/apt/sources.list.d/ubuntu.sources && \
+	test "$(grep -c "^URIs: https://snapshot.ubuntu.com/ubuntu/${snapshot_id}$" \
+		/etc/apt/sources.list.d/ubuntu.sources)" -eq 2
 RUN set -eu; \
 	update_apt_indexes() { \
 		attempt=1; \
