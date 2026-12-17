@@ -2,10 +2,10 @@ Origin: ReBroad
 Label: ReBroad Termux
 Suite: stable
 Codename: stable
-Date: Wed, 16 Dec 2026 18:43:12 GMT
+Date: Thu, 17 Dec 2026 11:39:24 GMT
 Architectures: aarch64
 Components: main
 Description: ReBroad Termux native packages (experimental)
 SHA256:
- b0076e5c73bee14be2cb0719568ab58ae7b517b5be2c20567a72bfe8dcdb4093             2727 main/binary-aarch64/Packages
- 3ba9da38661e73027b283e40c3fa5b3c5f2d742071ef32ad905488a15c2ea06c             1223 main/binary-aarch64/Packages.gz
+ 04babd10dd107cd6371ce2d8ece9af4f87ea77214b81ba791d548fe85642884d             2727 main/binary-aarch64/Packages
+ 36bebc83f4c57282fdd0411f2008856007663165d20273c7526fb96bf3827e25             1217 main/binary-aarch64/Packages.gz
