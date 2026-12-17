@@ -32,7 +32,7 @@
       "name": "zerotier-cli",
       "repository": "rebroad/ZeroTierOne",
       "branch": "exp3",
-      "source_commit": "8fcd455636b633b88cbe56da1a2f2881848b61c7",
+      "source_commit": "2604e251e5e8548537a9ca8710d224bde2367eae",
       "version_prefix": "1.16.2+rebroad1"
     }
   ]
