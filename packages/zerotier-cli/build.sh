@@ -2,7 +2,7 @@ TERMUX_PKG_HOMEPAGE=https://github.com/rebroad/ZeroTierOne
 TERMUX_PKG_DESCRIPTION="Command-line client for the local ZeroTier One service"
 TERMUX_PKG_LICENSE="MPL-2.0"
 TERMUX_PKG_MAINTAINER="@rebroad"
-TERMUX_PKG_VERSION="1.16.2+rebroad1.20261218103752.g44391674"
+TERMUX_PKG_VERSION="1.16.2+rebroad1.20261224113922.gdecd7564"
 TERMUX_PKG_SRCURL=git+https://github.com/rebroad/ZeroTierOne.git
 TERMUX_PKG_GIT_BRANCH=exp3
 TERMUX_PKG_SHA256=SKIP_CHECKSUM
@@ -15,8 +15,8 @@ TERMUX_PKG_BUILD_IN_SRC=true
 termux_step_post_get_source() {
 	local actual
 	actual=$(git -C "$TERMUX_PKG_SRCDIR" rev-parse HEAD)
-	if [[ "$actual" != "44391674f62d2f2cea61e2be5cfa3034b039c1eb" ]]; then
-		termux_error_exit "ReBroad ZeroTierOne source changed: expected 44391674f62d2f2cea61e2be5cfa3034b039c1eb, got $actual"
+	if [[ "$actual" != "decd7564ebe01702ed3fddb677aecf54801ae8a5" ]]; then
+		termux_error_exit "ReBroad ZeroTierOne source changed: expected decd7564ebe01702ed3fddb677aecf54801ae8a5, got $actual"
 	fi
 }
 
